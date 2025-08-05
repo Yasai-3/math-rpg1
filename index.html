@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>算数クイズRPG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>算数クイズRPG</h1>
+  <div id="stats">
+    HP: <span id="hp">100</span>｜レベル: <span id="level">1</span>｜経験値: <span id="exp">0</span>
+  </div>
+  <div id="dungeon"></div>
+  <div id="monster-area"></div>
+  <div id="log"></div>
+
+  <div id="controls">
+    <button onclick="move('up')">↑</button><br>
+    <button onclick="move('left')">←</button>
+    <button onclick="move('down')">↓</button>
+    <button onclick="move('right')">→</button>
+  </div>
+
+  <script src="quiz.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

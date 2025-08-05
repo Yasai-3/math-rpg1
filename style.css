@@ -1,0 +1,61 @@
+body {
+  font-family: sans-serif;
+  background: #eef;
+  text-align: center;
+  margin: 0;
+  padding: 10px;
+}
+
+#stats {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+#dungeon {
+  display: grid;
+  grid-template-columns: repeat(5, 50px);
+  gap: 4px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.cell {
+  width: 50px;
+  height: 50px;
+  background: #ccc;
+  border: 1px solid #999;
+}
+
+.player {
+  background: green;
+}
+
+.monster {
+  background: red;
+}
+
+.boss {
+  background: black;
+}
+
+#monster-area img {
+  width: 100px;
+  height: auto;
+}
+
+#log {
+  max-height: 120px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #000;
+  margin: 10px auto;
+  width: 90%;
+  padding: 5px;
+}
+
+#controls button {
+  padding: 12px;
+  font-size: 18px;
+  margin: 4px;
+  width: 60px;
+}
